@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Landing Page</title>
+  <meta name="description" content="Clean, responsive landing page in HTML/CSS/JS.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="wrap header">
+    <h1 class="brand">Your Brand</h1>
+    <nav class="nav">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact" class="btn">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="wrap hero" id="hero">
+      <div>
+        <h2>Do the thing, faster.</h2>
+        <p>Short value proposition goes here in one or two lines.</p>
+        <button id="openModal" class="btn">Watch demo</button>
+      </div>
+      <img src="https://picsum.photos/seed/landing/640/420" alt="Product hero" loading="lazy">
+    </section>
+
+    <section id="features" class="wrap grid-3">
+      <article><h3>Fast</h3><p>Lightning-quick performance and delivery.</p></article>
+      <article><h3>Simple</h3><p>Clean, readable code—no heavy frameworks.</p></article>
+      <article><h3>Reliable</h3><p>Responsive and tested on common devices.</p></article>
+    </section>
+
+    <section id="pricing" class="wrap pricing">
+      <h2>Simple Pricing</h2>
+      <div class="row">
+        <div class="card">
+          <h3>Starter</h3>
+          <p>Hero section + CTA</p>
+          <strong>$75</strong>
+        </div>
+        <div class="card">
+          <h3>Standard</h3>
+          <p>+ Features + Contact</p>
+          <strong>$125</strong>
+        </div>
+        <div class="card">
+          <h3>Premium</h3>
+          <p>+ Modal demo + Optimization</p>
+          <strong>$175</strong>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap contact">
+      <h2>Get in touch</h2>
+      <form id="contactForm" class="contact-form" novalidate>
+        <label>Email <input id="email" name="email" type="email" required></label>
+        <button type="submit" class="btn">Request a callback</button>
+        <p id="msg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <dialog id="modal" aria-label="Demo video">
+    <button id="closeModal" class="close" aria-label="Close">×</button>
+    <div class="video-16x9">
+      <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+              title="Demo" loading="lazy" allowfullscreen></iframe>
+    </div>
+  </dialog>
+
+  <footer class="wrap footer">© <span id="year"></span> Your Brand</footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
